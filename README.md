@@ -1,10 +1,10 @@
 # Roby's Portable Launcher for Minecraft
 
-A lightweight, portable Minecraft launcher developed independently by Roby using C# and Windows Forms.
+An independent, lightweight, portable Minecraft Java Edition launcher developed by Roby using C# and Windows Forms.
 
 ## About
 
-Roby's Portable Launcher for Minecraft is an independent launcher project designed to provide a convenient way to manage and launch Minecraft Java Edition installations.
+Roby's Portable Launcher for Minecraft is an independent launcher project designed to make managing and launching Minecraft Java Edition installations convenient.
 
 The project focuses on portability, a simple interface, Java runtime management, and useful launcher utilities.
 
@@ -22,40 +22,44 @@ The project focuses on portability, a simple interface, Java runtime management,
 
 *Feature availability may vary between development builds.*
 
-## ## Screenshots
+## Screenshots
 
 ### Main Menu
+
 ![Main Menu](Screenshots/Main-Menu.png)
 
 ### Version Selection
+
 ![Version Selection](Screenshots/Version-Selection.png)
 
 ### Settings
+
 ![Settings](Screenshots/Settings.png)
 
 ### Java Detection
+
 ![Java Detection](Screenshots/Java-Detection.png)
 
 ## Development
 
-**Project:** Roby's Portable Launcher for Minecraft  
-**Developer:** Roby  
-**Programming Language:** C#  
-**Framework:** .NET Framework 4.7.2  
-**Development Environment:** Visual Studio 2022  
-**Platform:** Windows
+- **Project:** Roby's Portable Launcher for Minecraft
+- **Developer:** Roby
+- **Programming Language:** C#
+- **Framework:** .NET Framework 4.7.2
+- **Development Environment:** Visual Studio 2022
+- **Platform:** Windows
 
 ## Repository Contents
 
-This repository contains selected source code, documentation, screenshots, and information about the project.
+This repository contains project information, documentation, screenshots, and copyright notices.
 
-The complete launcher project and certain development files are not publicly distributed.
+The complete launcher source code and certain development files are kept private and are not publicly distributed.
 
 ## Copyright and Licensing
 
 This repository is protected by the **Roby's Custom Copyright Notice (CCN)**.
 
-All Rights Reserved.
+**All Rights Reserved.**
 
 Public viewing and inspection are permitted under the terms of the CCN. Reproduction, modification, redistribution, and reuse require written authorization.
 
@@ -73,7 +77,7 @@ Minecraft is a trademark of Mojang Studios.
 
 For permission requests or questions regarding the project, contact:
 
-[robyscontactemail@gmail.com]
+[robyscontactemail@gmail.com](mailto:robyscontactemail@gmail.com)
 
 ---
 
