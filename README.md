@@ -1,0 +1,70 @@
+# Roby's Portable Launcher for Minecraft
+
+A lightweight, portable Minecraft launcher developed independently by Roby using C# and Windows Forms.
+
+## About
+
+Roby's Portable Launcher for Minecraft is an independent launcher project designed to provide a convenient way to manage and launch Minecraft Java Edition installations.
+
+The project focuses on portability, a simple interface, Java runtime management, and useful launcher utilities.
+
+## Features
+
+- Portable launcher design
+- Minecraft version selection
+- Java runtime detection and selection
+- Configurable memory allocation
+- Custom username configuration
+- Playtime tracking
+- Launch history and logging
+- Settings and launcher configuration
+- Animated Roby mascot
+
+*Feature availability may vary between development builds.*
+
+## Screenshots
+
+Screenshots of the launcher will be published here.
+
+## Development
+
+**Project:** Roby's Portable Launcher for Minecraft  
+**Developer:** Roby  
+**Programming Language:** C#  
+**Framework:** .NET Framework 4.7.2  
+**Development Environment:** Visual Studio 2022  
+**Platform:** Windows
+
+## Repository Contents
+
+This repository contains selected source code, documentation, screenshots, and information about the project.
+
+The complete launcher project and certain development files are not publicly distributed.
+
+## Copyright and Licensing
+
+This repository is protected by the **Roby's Custom Copyright Notice (CCN)**.
+
+All Rights Reserved.
+
+Public viewing and inspection are permitted under the terms of the CCN. Reproduction, modification, redistribution, and reuse require written authorization.
+
+See [LICENSE](LICENSE) for the complete copyright notice.
+
+## Disclaimer
+
+Roby's Portable Launcher for Minecraft is an independent, unofficial project.
+
+It is not affiliated with, endorsed by, sponsored by, or associated with Mojang Studios or Microsoft.
+
+Minecraft is a trademark of Mojang Studios.
+
+## Contact
+
+For permission requests or questions regarding the project, contact:
+
+[robyscontactemail@gmail.com]
+
+---
+
+Copyright (c) 2026 Roby. All Rights Reserved.
