@@ -2,6 +2,10 @@
 
 An independent, lightweight, portable Minecraft Java Edition launcher developed by Roby using C# and Windows Forms.
 
+> **DIGITAL CERTIFICATION STATUS: NOT CERTIFIED YET**
+>
+> The installer is currently unsigned because a trusted code-signing certificate has not yet been obtained. Windows SmartScreen may display an unrecognized app warning when running the installer.
+
 ## About
 
 Roby's Portable Launcher for Minecraft is an independent launcher project designed to make managing and launching Minecraft Java Edition installations convenient.
@@ -26,19 +30,19 @@ The project focuses on portability, a simple interface, Java runtime management,
 
 ### Main Menu
 
-![Main Menu](Screenshots/Main-Menu.png)
+[Main Menu](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Main-Menu.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Main-Menu.png))
 
 ### Version Selection
 
-![Version Selection](Screenshots/Version-Selection.png)
+[Version Selection](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Version-Selection.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Version-Selection.png))
 
 ### Settings
 
-![Settings](Screenshots/Settings.png)
+[Settings](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Settings.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Settings.png))
 
 ### Java Detection
 
-![Java Detection](Screenshots/Java-Detection.png)
+[Java Detection](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Java-Detection.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Java-Detection.png))
 
 ## Development
 
@@ -63,7 +67,7 @@ This repository is protected by the **Roby's Custom Copyright Notice (CCN)**.
 
 Public viewing and inspection are permitted under the terms of the CCN. Reproduction, modification, redistribution, and reuse require written authorization.
 
-See [LICENSE](LICENSE) for the complete copyright notice.
+See [LICENSE](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/LICENSE) for the complete copyright notice.
 
 ## Disclaimer
 
