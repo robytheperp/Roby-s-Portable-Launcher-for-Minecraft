@@ -30,19 +30,19 @@ The project focuses on portability, a simple interface, Java runtime management,
 
 ### Main Menu
 
-[Main Menu](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Main-Menu.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Main-Menu.png))
+![Main Menu](Screenshots/Main-Menu.png)
 
 ### Version Selection
 
-[Version Selection](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Version-Selection.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Version-Selection.png))
+![Version Selection](Screenshots/Version-Selection.png)
 
 ### Settings
 
-[Settings](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Settings.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Settings.png))
+![Settings](Screenshots/Settings.png)
 
 ### Java Detection
 
-[Java Detection](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/blob/main/Screenshots/Java-Detection.png) ([image](https://github.com/robytheperp/Roby-s-Portable-Launcher-for-Minecraft/raw/main/Screenshots/Java-Detection.png))
+![Java Detection](Screenshots/Java-Detection.png)
 
 ## Development
 
