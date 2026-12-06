@@ -1,24 +1,82 @@
-This is free and unencumbered software released into the public domain.
+# Roby's Portable Launcher for Minecraft
+## Custom Copyright Notice (CCN)
+### Copyright and Usage Restrictions
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright (c) 2026 Roby. All Rights Reserved.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+**Notice Type:** Custom Copyright Notice (CCN)  
+**Usage:** Viewing and inspection permitted; reproduction, modification, redistribution, and reuse require written authorization.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+This document establishes the copyright and usage restrictions applicable to the materials published in this repository.
 
-For more information, please refer to <https://unlicense.org>
+This CCN is a custom copyright notice. It is not an OSI-approved open-source license or a Creative Commons license.
+
+---
+
+### 1. Ownership and Copyright
+
+This repository contains selected source code, documentation, screenshots, graphics, artwork, branding, and other materials associated with Roby's Portable Launcher for Minecraft.
+
+Materials created by Roby are protected by applicable copyright and intellectual property laws.
+
+Third-party materials remain the property of their respective copyright holders and are subject to their own licenses and terms.
+
+### 2. Viewing and Inspection
+
+Permission is granted to view, read, and inspect publicly available materials in this repository for personal, informational, and educational purposes.
+
+Public access to this repository does not grant permission to reuse, reproduce, distribute, modify, or incorporate its contents into other projects.
+
+### 3. Restrictions
+
+Unless explicitly authorized in writing by the respective copyright holder, you may not:
+
+- Copy, reproduce, redistribute, or republish the source code.
+- Modify, adapt, or create derivative works from the source code.
+- Incorporate any source code into another project, application, or product.
+- Redistribute, reproduce, or commercially use screenshots, artwork, graphics, or mascot assets.
+- Use the project's name, branding, logos, or visual identity in another product or project.
+- Claim ownership of materials belonging to this project.
+- Remove or alter copyright notices associated with the project's materials.
+
+### 4. Branding and Artwork
+
+The Roby mascot, associated artwork, project branding, logos, screenshots, and visual assets created by Roby are protected by their respective copyright.
+
+No permission to use, reproduce, modify, or redistribute these materials is granted through publication of this repository.
+
+### 5. No Transfer of Rights
+
+No ownership, licensing, or other intellectual property rights are transferred or granted through the publication of this repository, except for the limited viewing and inspection permission described in Section 2.
+
+### 6. Permission Requests
+
+Requests for permission to use, reproduce, modify, redistribute, or incorporate any materials from this repository must be submitted in writing and approved by the respective copyright holder.
+
+Contact: [YOUR CONTACT EMAIL]
+
+Written permission must be obtained before undertaking any activity restricted by this notice.
+
+### 7. Third-Party Software and Trademarks
+
+This project is an independent, unofficial Minecraft launcher.
+
+Roby's Portable Launcher for Minecraft is not affiliated with, endorsed by, sponsored by, or associated with Mojang Studios or Microsoft.
+
+Minecraft and related trademarks remain the property of their respective owners.
+
+Third-party libraries, software, and other externally created materials remain subject to their respective licenses and terms.
+
+### 8. Disclaimer
+
+Materials are provided for informational and educational viewing purposes.
+
+The copyright holder makes no warranties regarding the completeness, accuracy, or suitability of the publicly available materials.
+
+Nothing in this notice grants permission to violate the licenses or intellectual property rights of third parties.
+
+---
+
+**ALL RIGHTS RESERVED.**
+
+Copyright (c) 2026 Roby.
