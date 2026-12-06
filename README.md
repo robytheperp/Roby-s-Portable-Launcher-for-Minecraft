@@ -22,9 +22,19 @@ The project focuses on portability, a simple interface, Java runtime management,
 
 *Feature availability may vary between development builds.*
 
-## Screenshots
+## ## Screenshots
 
-Screenshots of the launcher will be published here.
+### Main Menu
+![Main Menu](Screenshots/Main-Menu.png)
+
+### Version Selection
+![Version Selection](Screenshots/Version-Selection.png)
+
+### Settings
+![Settings](Screenshots/Settings.png)
+
+### Java Detection
+![Java Detection](Screenshots/Java-Detection.png)
 
 ## Development
 
