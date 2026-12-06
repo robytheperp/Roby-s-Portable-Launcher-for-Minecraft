@@ -22,7 +22,7 @@ The project focuses on portability, a simple interface, Java runtime management,
 - Playtime tracking
 - Launch history and logging
 - Settings and launcher configuration
-- Animated Roby mascot
+- Animated mascot
 
 *Feature availability may vary between development builds.*
 
